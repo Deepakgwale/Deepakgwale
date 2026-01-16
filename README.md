@@ -1,16 +1,78 @@
-## Hi there 👋
+# 👋 Hi, I'm Deepak Gwale
 
-<!--
-**Deepakgwale/Deepakgwale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I’m a technology-focused professional with an engineering background and a strong interest in building practical, efficient solutions. I enjoy learning new technologies, improving my problem-solving skills, and working on projects that have real-world impact.
 
-Here are some ideas to get you started:
+I believe in continuous learning, clean work, and collaborative development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+### 💻 Programming Languages
+- C  
+- C++  
+- Java  
+
+### 🗄️ Databases
+- MySQL  
+
+### ⚙️ Tools & Platforms
+- Git & GitHub  
+- VS Code  
+- Linux (Basic)  
+
+### 🌐 Networking
+- Computer Networking Fundamentals  
+- TCP/IP, UDP  
+- OSI & TCP/IP Models  
+- IP Addressing & Subnetting  
+- LAN, WAN, MAN  
+- Network Troubleshooting  
+
+### 🔌 Hardware & Networking
+- Network Devices: Router, Switch, Hub  
+- Cable Types: Ethernet (UTP/STP), Fiber (Basic)  
+- Crimping & Cable Testing  
+- Basic Network Setup & Configuration  
+- Hardware Troubleshooting  
+
+## 🎓 Education
+### Bachelor
+**Bachelor’s Degree in Technology**  
+Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal, India
+
+### Master
+**Master’s Degree in Technology**
+Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal, India
+
+---
+
+## 🛠️ Skills
+- Problem Solving & Analytical Thinking  
+- Programming Fundamentals  
+- Engineering Concepts  
+- Git & Version Control  
+- Team Collaboration  
+- Time Management
+
+---
+
+## 🌱 Currently Learning
+- Modern software development tools  
+- Best coding practices  
+- New technologies in engineering and IT  
+
+---
+
+## 🎯 Career Goal
+To grow as a skilled professional by contributing to impactful projects, continuously improving my technical abilities, and delivering high-quality solutions.
+
+---
+
+## 📫 Connect With Me
+- GitHub: *You’re already here!* 😄  
+- LinkedIn: *(Add your profile link)*  
+
+---
+
+⭐ *Feel free to explore my repositories and projects.*
