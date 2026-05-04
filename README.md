@@ -19,7 +19,8 @@ I believe in continuous learning, clean work, and collaborative development.
 ### ⚙️ Tools & Platforms
 - Git & GitHub  
 - VS Code  
-- Linux (Basic)  
+- Linux (Basic)
+- Jenkins 
 
 ### 🌐 Networking
 - Computer Networking Fundamentals  
